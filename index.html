@@ -138,7 +138,7 @@
     </div>
     <h1>Política de Privacidade</h1>
     <p>Como o aplicativo Starline Softphone para Android e iPhone usa e protege os seus dados.</p>
-    <p class="dates">Última atualização: 16 de novembro de 2026 (versão para iPhone) · Vigente a partir de: 16 de novembro de 2026</p>
+    <p class="dates">Última atualização: 23 de novembro de 2026 (novos caminhos na tela Ajustes) · Vigente a partir de: 23 de novembro de 2026</p>
   </div>
 </header>
 
@@ -152,7 +152,7 @@
       <li><strong>Não vendemos dados, não mostramos anúncios</strong> e não acompanhamos o que você faz no app para criar perfis.</li>
       <li>Os <strong>contatos</strong> que você importa e o <strong>histórico de ligações do app</strong> ficam <strong>só no seu celular</strong>. O PABX da sua empresa mantém o próprio registro das ligações (veja a <a href="#dados">seção 2</a>).</li>
       <li><strong>O app não grava ligações.</strong> Localização, fotos e arquivos só saem do celular quando <strong>você mesmo</strong> os envia em uma conversa.</li>
-      <li>Para a ligação tocar com o celular bloqueado, o <strong>servidor de push da Starline</strong> guarda o número do ramal e a senha dele, que fica <strong>cifrada</strong>, e usa o Firebase, do Google (no Android), ou o serviço de push da Apple (no iPhone), para acordar o celular (cada aviso leva o número e o nome de quem está ligando). Antes de ativar o ramal, o app avisa isso e só usa o servidor se você tocar em “Continuar”; depois, dá para desligar em Ajustes a qualquer momento.</li>
+      <li>Para a ligação tocar com o celular bloqueado, o <strong>servidor de push da Starline</strong> guarda o número do ramal e a senha dele, que fica <strong>cifrada</strong>, e usa o Firebase, do Google (no Android), ou o serviço de push da Apple (no iPhone), para acordar o celular (cada aviso leva o número e o nome de quem está ligando). Antes de ativar o ramal, o app avisa isso e só usa o servidor se você tocar em “Continuar”; depois, dá para desligar em Ajustes → Avançado a qualquer momento.</li>
       <li>Os dados do app viajam por <strong>conexões criptografadas</strong> (os detalhes e os limites estão na <a href="#seguranca">seção 8</a>). Para pedir acesso, correção ou exclusão dos seus dados, escreva para <a href="mailto:connect@starline.tec.br">connect@starline.tec.br</a>.</li>
     </ul>
   </div>
@@ -190,7 +190,7 @@
     <div class="callout">
       <p><strong>Importante:</strong> para o app funcionar, é indispensável usar o número do ramal, a senha dele e os dados de conexão. Sem eles, não há como fazer nem receber ligações. Os demais recursos (StarAPI, localização, anexos, importar contatos) só são usados se você ou a sua empresa escolherem.</p>
     </div>
-    <p>A partir da versão 2.5.0, esta política também pode ser aberta no próprio app, em <span class="path">Ajustes → Política de Privacidade</span> (abaixo da versão do app).</p>
+    <p>A partir da versão 2.5.0, esta política também pode ser aberta no próprio app, em <span class="path">Ajustes → Política de privacidade</span>.</p>
   </section>
 
   <!-- 2 -->
@@ -227,7 +227,7 @@
         <dd>
           <ul>
             <li>A voz e os dados da ligação vão para o PABX. Ligações para números de fora seguem do PABX pelas redes das operadoras de telefonia.</li>
-            <li>Para montar o áudio, o app consulta um servidor do Google (chamado STUN) e, se outro servidor STUN tiver sido configurado (em Ajustes ou no QR Code), também esse. Eles veem apenas o endereço IP público do seu celular.</li>
+            <li>Para montar o áudio, o app consulta um servidor do Google (chamado STUN) e, se outro servidor STUN tiver sido configurado (em Ajustes → Avançado ou no QR Code), também esse. Eles veem apenas o endereço IP público do seu celular.</li>
             <li><strong>O app não grava ligações.</strong> O PABX guarda registros das ligações (como número, data, hora e duração) e pode gravar ligações, se a gravação estiver ativada para a sua empresa.</li>
             <li>Durante a ligação, o app mede a qualidade do áudio (por exemplo, perda de pacotes, atrasos e se a rede é Wi-Fi ou dados móveis). Isso serve só para o diagnóstico. O conteúdo da conversa não é analisado.</li>
           </ul>
@@ -253,7 +253,7 @@
         <dt>Aviso no app</dt>
         <dd>Ao ativar o ramal (e, para quem já usava o app antes da versão 2.5.0, na primeira abertura dela), o app explica que o ramal e a senha ficam guardados no servidor de push e só segue com ele se você tocar em “Continuar”. Em “Não usar o servidor de push”, nada é enviado a esse servidor.</dd>
         <dt>Como desligar</dt>
-        <dd>Em <span class="path">Ajustes → Receber chamadas pelo servidor de push</span>, desligue “Acordar o celular quando chegar ligação”. O seu cadastro é apagado do servidor na hora. Se o celular estiver sem internet nesse momento, ele é apagado automaticamente em até 30 dias sem conexão. O app continua recebendo ligações pela conexão direta com o PABX enquanto estiver ativo no celular, mas pode deixar de tocar se o sistema do celular fechar o app para economizar bateria. No iPhone, sem o servidor de push, a ligação só toca com o app aberto na tela.</dd>
+        <dd>Em <span class="path">Ajustes → Avançado → Receber chamadas pelo servidor de push</span>, desligue “Acordar o celular quando chegar ligação” e confirme. O seu cadastro é apagado do servidor na hora. Se o celular estiver sem internet nesse momento, ele é apagado automaticamente em até 30 dias sem conexão. O app continua recebendo ligações pela conexão direta com o PABX enquanto estiver ativo no celular, mas pode deixar de tocar se o sistema do celular fechar o app para economizar bateria. No iPhone, sem o servidor de push, a ligação só toca com o app aberto na tela.</dd>
       </dl>
     </div>
 
@@ -338,7 +338,7 @@
       <div class="card-head"><h3>Diagnóstico para o suporte</h3><span class="tag opt">Só quando você envia</span></div>
       <dl>
         <dt>Como funciona</dt>
-        <dd>O app mantém na memória um registro técnico dos últimos eventos (no máximo 120), que some quando o app é encerrado. Ele só sai do celular se você tocar em <span class="path">Ajustes → Diagnóstico SIP / WebRTC → Compartilhar diagnóstico (suporte)</span> e escolher para onde enviar, como o e-mail ou o WhatsApp do suporte.</dd>
+        <dd>O app mantém na memória um registro técnico dos últimos eventos (no máximo 120), que some quando o app é encerrado. Ele só sai do celular se você tocar em <span class="path">Ajustes → Enviar diagnóstico ao suporte</span> e escolher para onde enviar, como o e-mail ou o WhatsApp do suporte.</dd>
         <dt>O que contém</dt>
         <dd>Versão do app e do sistema do celular, ramal e domínio, endereço do servidor, situação e rota da conexão e os eventos recentes. Os eventos incluem os endereços IP do celular e as medições de qualidade das ligações. Números de telefone com 6 ou mais dígitos saem mascarados (por exemplo, ••••••••17), mas o nome de um contato da agenda, ou o nome exibido de quem ligou, pode aparecer em alguns eventos. <strong>Não contém</strong> senhas, as teclas digitadas nem a chave de acesso ao servidor de push.</dd>
       </dl>
@@ -361,7 +361,7 @@
       <li><strong>Chamada em tela cheia</strong> (Android 14 ou mais novo): mostrar a tela de ligação com o celular bloqueado. O app só aparece sobre a tela bloqueada durante ligações.</li>
       <li><strong>Contatos:</strong> só quando você toca em importar a agenda do celular.</li>
       <li><strong>Localização:</strong> só quando você envia a localização em uma conversa.</li>
-      <li><strong>Iniciar com o celular, manter a conexão e economia de bateria</strong> (Android): reconectar o ramal sozinho depois de reiniciar o celular ou atualizar o app e manter a conexão ativa para as ligações tocarem. A liberação da economia de bateria é opcional e só é pedida se você tocar nela em Ajustes.</li>
+      <li><strong>Iniciar com o celular, manter a conexão e economia de bateria</strong> (Android): reconectar o ramal sozinho depois de reiniciar o celular ou atualizar o app e manter a conexão ativa para as ligações tocarem. A liberação da economia de bateria é opcional e só é pedida se você tocar nela em Ajustes → Avançado.</li>
       <li><strong>Área de transferência:</strong> o app só lê um número copiado quando você segura o visor do discador para colar, e só copia um texto quando você toca em “Copiar texto”.</li>
     </ul>
     <p><strong>O app não usa</strong> o ID de publicidade do celular, não usa ferramentas de anúncios e não usa ferramentas de terceiros para acompanhar o que você faz no app. No Android, além do leitor de QR Code (ML Kit), o Firebase envia ao Google dados técnicos do aparelho (modelo, marca, versão do Android e do app) quando cria ou renova o código de notificação, como descrito acima. Nenhum deles é usado para anúncios.</p>
@@ -539,10 +539,10 @@
     <ul class="steps">
       <li><span class="path">Histórico → Limpar</span>: apaga o histórico de ligações do celular.</li>
       <li><span class="path">Contatos → Limpar Tudo</span>: apaga a agenda do app.</li>
-      <li><span class="path">Ajustes → Receber chamadas pelo servidor de push</span>: desligar “Acordar o celular quando chegar ligação” apaga na hora o seu cadastro no servidor de push. Se o celular estiver sem internet nesse momento, ele é apagado automaticamente em até 30 dias sem conexão (<a href="#retencao">seção 7</a>).</li>
-      <li><span class="path">Ajustes → Desconectar Ramal / Trocar de Conta</span>: desconecta o ramal deste celular e apaga na hora o cadastro dele no servidor de push (se o celular estiver sem internet nesse momento, o cadastro é apagado automaticamente em até 30 dias sem conexão). A lista de ramais salvos continua no celular, protegida, para facilitar uma nova conexão. Para apagar também essa lista, com as senhas, exclua os ramais em Gerenciar Ramais antes de desconectar, ou desinstale o app.</li>
-      <li><span class="path">Gerenciar Ramais</span> (toque no indicador de status no topo da tela) <span class="path">→ excluir o ramal</span>: apaga do celular os dados daquele ramal, inclusive a senha. Se for o último ramal salvo, toque logo depois, ainda com o app aberto, em <span class="path">Ajustes → Desconectar Ramal / Trocar de Conta</span> para apagar também o cadastro dele no servidor de push.</li>
-      <li><span class="path">Ajustes → StarAPI (WhatsApp) → Desconectar</span>: apaga do celular a chave de acesso ao StarAPI. Para invalidar a chave também no servidor, peça ao administrador do StarAPI da sua empresa ou a nós.</li>
+      <li><span class="path">Ajustes → Avançado → Receber chamadas pelo servidor de push</span>: desligar “Acordar o celular quando chegar ligação” e confirmar apaga na hora o seu cadastro no servidor de push. Se o celular estiver sem internet nesse momento, ele é apagado automaticamente em até 30 dias sem conexão (<a href="#retencao">seção 7</a>).</li>
+      <li><span class="path">Ajustes → Avançado → Desconectar ramal deste celular</span>: desconecta o ramal deste celular e apaga na hora o cadastro dele no servidor de push (se o celular estiver sem internet nesse momento, o cadastro é apagado automaticamente em até 30 dias sem conexão). A lista de ramais salvos continua no celular, protegida, para facilitar uma nova conexão. Para apagar também essa lista, com as senhas, exclua os ramais em Gerenciar Ramais antes de desconectar, ou desinstale o app.</li>
+      <li><span class="path">Gerenciar Ramais</span> (toque no indicador de status no topo da tela) <span class="path">→ excluir o ramal</span>: apaga do celular os dados daquele ramal, inclusive a senha. Se for o último ramal salvo, toque logo depois, ainda com o app aberto, em <span class="path">Ajustes → Avançado → Desconectar ramal deste celular</span> para apagar também o cadastro dele no servidor de push.</li>
+      <li><span class="path">Ajustes → Avançado → StarAPI (WhatsApp) → Desconectar</span>: apaga do celular a chave de acesso ao StarAPI. Para invalidar a chave também no servidor, peça ao administrador do StarAPI da sua empresa ou a nós.</li>
       <li><strong>Desinstalar o app</strong> apaga tudo o que ele guardou no celular. Antes de desinstalar, toque em “Desconectar Ramal”, com o celular conectado à internet, para que o cadastro no servidor de push seja apagado na hora. Se não fizer isso, ele é apagado automaticamente, como explicado na <a href="#retencao">seção 7</a>.</li>
     </ul>
     <h3>Dados nos servidores</h3>
