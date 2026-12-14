@@ -138,7 +138,7 @@
     </div>
     <h1>Política de Privacidade</h1>
     <p>Como o aplicativo Starline Softphone para Android e iPhone usa e protege os seus dados.</p>
-    <p class="dates">Última atualização: 23 de novembro de 2026 (novos caminhos na tela Ajustes) · Vigente a partir de: 23 de novembro de 2026</p>
+    <p class="dates">Última atualização: 14 de dezembro de 2026 (resumo técnico das ligações e localização aproximada no Android) · Vigente a partir de: 14 de dezembro de 2026</p>
   </div>
 </header>
 
@@ -148,10 +148,11 @@
     <h2 id="resumo">Em resumo</h2>
     <ul>
       <li>O <strong>Starline Softphone</strong> é uma ferramenta de trabalho. Ele transforma o celular em um <strong>ramal do telefone da empresa</strong> e dá acesso ao <strong>StarAPI</strong>, o atendimento por WhatsApp da Starline. A Starline fornece o app à empresa em que você trabalha. <strong>O app não cria contas</strong>: o ramal e o acesso ao StarAPI vêm da sua empresa.</li>
-      <li>Usamos seus dados <strong>para o app funcionar</strong>: conectar o ramal, fazer e receber ligações (inclusive com o celular bloqueado), mostrar e enviar mensagens do StarAPI e dar suporte técnico. A exceção são as bibliotecas do Google usadas no app para Android (o Firebase, que entrega os avisos de ligação, e o leitor de QR Code): elas enviam ao Google dados técnicos do aparelho, como modelo e versões, que o Google também usa em diagnóstico e estatísticas das próprias bibliotecas (veja a <a href="#dados">seção 2</a>). O app para iPhone não usa essas bibliotecas.</li>
+      <li>Usamos seus dados <strong>para o app funcionar</strong>: conectar o ramal, fazer e receber ligações (inclusive com o celular bloqueado), mostrar e enviar mensagens do StarAPI, medir a qualidade das ligações e dar suporte técnico. A exceção são as bibliotecas do Google usadas no app para Android (o Firebase, que entrega os avisos de ligação, e o leitor de QR Code): elas enviam ao Google dados técnicos do aparelho, como modelo e versões, que o Google também usa em diagnóstico e estatísticas das próprias bibliotecas (veja a <a href="#dados">seção 2</a>). O app para iPhone não usa essas bibliotecas.</li>
       <li><strong>Não vendemos dados, não mostramos anúncios</strong> e não acompanhamos o que você faz no app para criar perfis.</li>
-      <li>Os <strong>contatos</strong> que você importa e o <strong>histórico de ligações do app</strong> ficam <strong>só no seu celular</strong>. O PABX da sua empresa mantém o próprio registro das ligações (veja a <a href="#dados">seção 2</a>).</li>
+      <li>Os <strong>contatos</strong> que você importa e o <strong>histórico de ligações do app</strong> (com os números e os nomes) ficam <strong>só no seu celular</strong>. O PABX da sua empresa mantém o próprio registro das ligações (veja a <a href="#dados">seção 2</a>).</li>
       <li><strong>O app não grava ligações.</strong> Localização, fotos e arquivos só saem do celular quando <strong>você mesmo</strong> os envia em uma conversa.</li>
+      <li>Depois das ligações, o app manda ao servidor de push da Starline um <strong>resumo técnico</strong> de cada uma (rede, sinal e qualidade do áudio), <strong>sem o número nem o nome</strong> de quem ligou ou recebeu, para o suporte achar problemas. Dá para desligar em <span class="path">Ajustes → Avançado</span>.</li>
       <li>Para a ligação tocar com o celular bloqueado, o <strong>servidor de push da Starline</strong> guarda o número do ramal e a senha dele, que fica <strong>cifrada</strong>, e usa o Firebase, do Google (no Android), ou o serviço de push da Apple (no iPhone), para acordar o celular (cada aviso leva o número e o nome de quem está ligando). Antes de ativar o ramal, o app avisa isso e só usa o servidor se você tocar em “Continuar”; depois, dá para desligar em Ajustes → Avançado a qualquer momento.</li>
       <li>Os dados do app viajam por <strong>conexões criptografadas</strong> (os detalhes e os limites estão na <a href="#seguranca">seção 8</a>). Para pedir acesso, correção ou exclusão dos seus dados, escreva para <a href="mailto:connect@starline.tec.br">connect@starline.tec.br</a>.</li>
     </ul>
@@ -229,7 +230,7 @@
             <li>A voz e os dados da ligação vão para o PABX. Ligações para números de fora seguem do PABX pelas redes das operadoras de telefonia.</li>
             <li>Para montar o áudio, o app consulta um servidor do Google (chamado STUN) e, se outro servidor STUN tiver sido configurado (em Ajustes → Avançado ou no QR Code), também esse. Eles veem apenas o endereço IP público do seu celular.</li>
             <li><strong>O app não grava ligações.</strong> O PABX guarda registros das ligações (como número, data, hora e duração) e pode gravar ligações, se a gravação estiver ativada para a sua empresa.</li>
-            <li>Durante a ligação, o app mede a qualidade do áudio (por exemplo, perda de pacotes, atrasos e se a rede é Wi-Fi ou dados móveis). Isso serve só para o diagnóstico. O conteúdo da conversa não é analisado.</li>
+            <li>Durante a ligação, o app mede a qualidade do áudio: perda de pacotes, falhas no som, atrasos, o nível do ruído de fundo, se a rede é Wi-Fi ou dados móveis e, no Android, a força do sinal do Wi-Fi (sem o nome da rede). <strong>O app não ouve nem grava a conversa:</strong> o nível do ruído de fundo é um número de volume que o próprio sistema de áudio da ligação informa. As medições vão para o diagnóstico, que só sai do celular quando você o envia, e para o resumo técnico de cada ligação (veja abaixo).</li>
           </ul>
         </dd>
       </dl>
@@ -310,7 +311,7 @@
         <dt>Quando</dt>
         <dd>Somente quando você toca em “Localização” em uma conversa do StarAPI e confirma o envio. <strong>O app não usa a localização em segundo plano.</strong></dd>
         <dt>Para quê e para onde vai</dt>
-        <dd>O app pega a posição atual (ou a última conhecida) do celular e a transforma em um link de mapa do Google Maps, enviado na conversa. O link vai para o StarAPI e para o cliente no WhatsApp (numa nota interna, só a equipe da sua empresa vê). O app não se conecta ao Google Maps: o mapa só abre se alguém tocar no link.</dd>
+        <dd>O app pega a posição atual (ou a última conhecida) do celular e a transforma em um link de mapa do Google Maps, enviado na conversa. No Android, a partir da versão 2.5.7, o app só tem acesso à <strong>localização aproximada</strong>, que pode errar por até alguns quilômetros; no iPhone, à que você permitir (a exata, se a opção “Localização Exata” estiver ligada). O link vai para o StarAPI e para o cliente no WhatsApp (numa nota interna, só a equipe da sua empresa vê). O app não se conecta ao Google Maps: o mapa só abre se alguém tocar no link.</dd>
       </dl>
     </div>
 
@@ -338,9 +339,25 @@
       <div class="card-head"><h3>Diagnóstico para o suporte</h3><span class="tag opt">Só quando você envia</span></div>
       <dl>
         <dt>Como funciona</dt>
-        <dd>O app mantém na memória um registro técnico dos últimos eventos (no máximo 120), que some quando o app é encerrado. Ele só sai do celular se você tocar em <span class="path">Ajustes → Enviar diagnóstico ao suporte</span> e escolher para onde enviar, como o e-mail ou o WhatsApp do suporte.</dd>
+        <dd>O app mantém na memória um registro técnico dos últimos eventos (no máximo 200), que some quando o app é encerrado, e guarda num arquivo do próprio app, no celular, um resumo das 10 últimas ligações. Eles só saem do celular se você tocar em <span class="path">Ajustes → Enviar diagnóstico ao suporte</span> e escolher para onde enviar, como o e-mail ou o WhatsApp do suporte.</dd>
         <dt>O que contém</dt>
-        <dd>Versão do app e do sistema do celular, ramal e domínio, endereço do servidor, situação e rota da conexão e os eventos recentes. Os eventos incluem os endereços IP do celular e as medições de qualidade das ligações. Números de telefone com 6 ou mais dígitos saem mascarados (por exemplo, ••••••••17), mas o nome de um contato da agenda, ou o nome exibido de quem ligou, pode aparecer em alguns eventos. <strong>Não contém</strong> senhas, as teclas digitadas nem a chave de acesso ao servidor de push.</dd>
+        <dd>Versão do app e do sistema do celular (no Android, também o fabricante e o modelo), fuso horário, ramal e domínio, endereço do servidor, situação e rota da conexão, a rede atual, o começo do identificador do aparelho no servidor de push, os eventos recentes e o resumo das 10 últimas ligações (o mesmo do resumo técnico, abaixo, com o ramal ou o telefone do outro lado e, nas mais recentes, os eventos de cada uma). Os eventos incluem os endereços IP do celular e as medições de qualidade das ligações. Números de telefone com 6 ou mais dígitos saem mascarados (por exemplo, ••••••••17), mas o nome de um contato da agenda, ou o nome exibido de quem ligou, pode aparecer em alguns eventos. <strong>Não contém</strong> senhas, as teclas digitadas nem a chave de acesso ao servidor de push.</dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>Resumo técnico das ligações</h3><span class="tag opt">Vem ligado · pode desligar</span></div>
+      <dl>
+        <dt>Quais dados</dt>
+        <dd>De cada ligação: se foi feita ou recebida, a data e a hora, quanto tempo levou para tocar e para ser atendida, a duração da conversa, como terminou e quem desligou, um código técnico da ligação, se o aviso do servidor de push acordou o app, a rede e a força do sinal do Wi-Fi no começo e no fim (sem o nome da rede), os tipos de caminho de rede usados pelo áudio (sem endereços IP), por onde o áudio saiu (fone, viva-voz ou Bluetooth) e as medições de qualidade de cada trecho de 5 segundos (perda de pacotes, falhas no som, atrasos e o nível do ruído de fundo). Junto vão a versão do app, a do sistema e, no Android, o fabricante e o modelo do celular.</dd>
+        <dt>O que nunca vai</dt>
+        <dd>O número, o ramal ou o nome de quem ligou ou recebeu a ligação, o que foi falado e os eventos do diagnóstico. Antes de enviar, o app esconde qualquer sequência de 6 ou mais dígitos, e o servidor confere de novo.</dd>
+        <dt>Para quê</dt>
+        <dd>Achar e corrigir problemas de qualidade (cortes, chiado, ligações que caem ou demoram a tocar) antes de você precisar reclamar e acompanhar a confiabilidade do serviço.</dd>
+        <dt>Quando e para onde vai</dt>
+        <dd>Em lotes, depois das ligações (no máximo a cada 30 minutos, ou antes se já houver 5 ligações) e nunca durante uma ligação, para o servidor de push da Starline (<code>push.starline.tec.br</code>), pela mesma conexão criptografada. Só com o servidor de push ligado. No servidor, cada resumo vira uma linha dos registros técnicos (veja a <a href="#retencao">seção 7</a>). No Android, o resumo vem a partir da versão 2.5.7; no iPhone, o app ainda não envia esse resumo.</dd>
+        <dt>Como desligar</dt>
+        <dd>Em <span class="path">Ajustes → Avançado → Receber chamadas pelo servidor de push</span>, desligue “Enviar resumo técnico das ligações”. As ligações que terminarem com a opção desligada nunca são enviadas, nem se você a ligar de novo depois. Desligar o servidor de push também desliga o resumo.</dd>
       </dl>
     </div>
 
@@ -360,7 +377,7 @@
       <li><strong>Câmera:</strong> ler o QR Code e tirar fotos para o StarAPI.</li>
       <li><strong>Chamada em tela cheia</strong> (Android 14 ou mais novo): mostrar a tela de ligação com o celular bloqueado. O app só aparece sobre a tela bloqueada durante ligações.</li>
       <li><strong>Contatos:</strong> só quando você toca em importar a agenda do celular.</li>
-      <li><strong>Localização:</strong> só quando você envia a localização em uma conversa.</li>
+      <li><strong>Localização:</strong> só quando você envia a localização em uma conversa. No Android, a partir da versão 2.5.7, o app só pede a localização aproximada.</li>
       <li><strong>Iniciar com o celular, manter a conexão e economia de bateria</strong> (Android): reconectar o ramal sozinho depois de reiniciar o celular ou atualizar o app e manter a conexão ativa para as ligações tocarem. A liberação da economia de bateria é opcional e só é pedida se você tocar nela em Ajustes → Avançado.</li>
       <li><strong>Área de transferência:</strong> o app só lê um número copiado quando você segura o visor do discador para colar, e só copia um texto quando você toca em “Copiar texto”.</li>
     </ul>
@@ -372,10 +389,11 @@
     <h2><span class="num">3.</span>O que fica só no seu celular</h2>
     <ul>
       <li><strong>Contatos:</strong> o app só lê a agenda quando você toca em <span class="path">Contatos → Importar Contatos → Agenda do Próprio Celular</span>. Ele traz nome, telefones e empresa. Você também pode cadastrar contatos à mão ou importar um arquivo escolhido por você. Os contatos ficam guardados apenas no app, no seu celular, e servem para mostrar nomes nas ligações e no histórico e para transferir ligações. <strong>O app não envia a sua agenda à Starline nem a ninguém.</strong> Só saem do celular o número para o qual você liga ou transfere e, se você compartilhar o diagnóstico, o nome que aparecer nele.</li>
-      <li><strong>Histórico de ligações:</strong> as 100 ligações mais recentes, com número, nome, se foi feita ou recebida, data, hora, duração e situação. Você pode apagá-lo em <span class="path">Histórico → Limpar</span>. O PABX mantém o próprio registro das ligações (veja a <a href="#dados">seção 2</a>), que não é apagado por aqui.</li>
+      <li><strong>Histórico de ligações:</strong> as 100 ligações mais recentes, com número, nome, se foi feita ou recebida, data, hora, duração e situação. Você pode apagá-lo em <span class="path">Histórico → Limpar</span>. O PABX mantém o próprio registro das ligações (veja a <a href="#dados">seção 2</a>), que não é apagado por aqui. O resumo técnico de cada ligação (seção 2) não leva o número nem o nome.</li>
+      <li><strong>Resumo das últimas ligações, para o diagnóstico:</strong> as 10 ligações mais recentes, com os telefones de 6 ou mais dígitos mascarados, num arquivo do próprio app. Só saem do celular no diagnóstico que você envia (e, sem números, no resumo técnico, se a opção estiver ligada).</li>
       <li><strong>Preferências:</strong> sons, horários de atendimento, filtros e outros ajustes do app.</li>
       <li><strong>Notificações:</strong> a notificação de ligação sempre mostra o número e o nome de quem liga, inclusive com a tela bloqueada, para você poder atender. As notificações do StarAPI mostram o nome (ou o telefone) do cliente e o texto da mensagem e também podem aparecer na tela bloqueada. Para esconder o texto das mensagens do StarAPI, ative a opção de ocultar conteúdo sensível nas configurações do celular. No Android 11 ou mais novo, as conversas com mensagem nova também aparecem como atalhos ao segurar o ícone do app. Esses atalhos somem quando a notificação some.</li>
-      <li><strong>Proteção:</strong> a senha do ramal, a chave de acesso ao StarAPI, o histórico e os contatos ficam em uma área protegida: no Android, pelo cofre de chaves (Keystore), fora das cópias de segurança (backup) do celular; no iPhone, nas Chaves (Keychain), presas a este aparelho, sem ir para o iCloud nem para outro iPhone. Fora dessa área ficam apenas as cópias temporárias de anexos (seção 2) e, no Android, uma preferência com o número do ramal, nunca a senha, usada para reconectar sozinho depois de reiniciar o celular.</li>
+      <li><strong>Proteção:</strong> a senha do ramal, a chave de acesso ao StarAPI, o histórico e os contatos ficam em uma área protegida: no Android, pelo cofre de chaves (Keystore), fora das cópias de segurança (backup) do celular; no iPhone, nas Chaves (Keychain), presas a este aparelho, sem ir para o iCloud nem para outro iPhone. Fora dessa área ficam apenas as cópias temporárias de anexos (seção 2), o resumo das últimas ligações para o diagnóstico e, no Android, uma preferência com o número do ramal, nunca a senha, usada para reconectar sozinho depois de reiniciar o celular.</li>
     </ul>
     <p>A Starline não tem acesso aos contatos, ao histórico nem às preferências guardados no celular. Eles são apagados quando você os limpa no app ou quando desinstala o app.</p>
   </section>
@@ -390,6 +408,7 @@
       <li><strong>Contatos importados:</strong> ficam só no seu celular. A Starline não recebe nem trata esses dados.</li>
       <li><strong>Dados técnicos enviados ao Google pelas bibliotecas do app para Android</strong> (o leitor de QR Code, chamado ML Kit, e o Firebase): legítimo interesse (art. 7º, IX) em usar um leitor de QR Code e um serviço de avisos confiáveis. O Google usa esses dados também para diagnóstico e estatísticas de uso das próprias bibliotecas.</li>
       <li><strong>Suporte técnico e diagnóstico:</strong> legítimo interesse (art. 7º, IX) em resolver os problemas que você ou a sua empresa relatarem. O diagnóstico só é enviado quando você decide.</li>
+      <li><strong>Resumo técnico das ligações:</strong> legítimo interesse da Starline e da sua empresa (art. 7º, IX) em garantir que as ligações funcionem bem e em achar problemas antes que virem reclamação. O resumo não tem números, nomes nem o conteúdo das ligações, e você pode desligá-lo a qualquer momento (veja a <a href="#dados">seção 2</a>).</li>
       <li><strong>Segurança e prevenção de abuso</strong> (como limites de tentativas e registros técnicos dos servidores): legítimo interesse (art. 7º, IX).</li>
       <li><strong>Cumprimento de lei, ordem de autoridade e defesa em processos</strong> (como a guarda dos registros de acesso descrita na <a href="#retencao">seção 7</a>): obrigação legal ou regulatória (art. 7º, II) e exercício regular de direitos (art. 7º, VI).</li>
     </ul>
@@ -443,7 +462,7 @@
       <ul>
         <li>Ficam até você apagar ou desinstalar o app.</li>
         <li>O histórico guarda só as 100 ligações mais recentes.</li>
-        <li>O diagnóstico fica só na memória e some quando o app é encerrado.</li>
+        <li>Os eventos do diagnóstico ficam só na memória e somem quando o app é encerrado. O resumo das 10 últimas ligações fica no arquivo do app até ser substituído por ligações mais novas ou até o app ser desinstalado.</li>
         <li>Cópias temporárias de anexos ficam até o sistema do celular limpá-las ou até o app ser desinstalado.</li>
       </ul>
     </div>
@@ -461,7 +480,7 @@
           </ul>
         </li>
         <li>Uma ligação que chega enquanto o celular “dorme” fica só na memória do servidor, por até 45 segundos.</li>
-        <li>Registros técnicos do servidor (identificador do aparelho, ramal e motivos de erro; sem o número de quem liga, sem senhas, sem chaves e sem endereços IP): ficam só no servidor e são apagados a cada atualização ou reinício dele, normalmente em poucas semanas.</li>
+        <li>Registros técnicos do servidor (identificador do aparelho, ramal, motivos de erro e os resumos técnicos das ligações; sem o número de quem liga, sem senhas, sem chaves e sem endereços IP): ficam só no servidor e são apagados a cada atualização ou reinício dele, normalmente em poucas semanas.</li>
       </ul>
     </div>
 
